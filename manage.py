@@ -23,3 +23,4 @@ if __name__ == '__main__':
 
 
 # CampusConnect project
+# Learning Git with CampusConnect
