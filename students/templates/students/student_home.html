@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CampusConnect</title>
+</head>
+<body>
+
+    <h2>Our Students</h2>
+
+{% if students %}
+    {% for student in students %}
+        <p>{{ student.name }} - {{ student.course }}</p>
+    {% endfor %}
+{% else %}
+    <p>No students found!</p>
+{% endif %}
+
+</body>
+</html>

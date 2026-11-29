@@ -1,5 +1,12 @@
-from django.http import HttpResponse
+from django.shortcuts import render
+from .models import Student
 
 
 def student_home(request):
-    return HttpResponse("Welcome to CampusConnect Students!")
+    students = Student.objects.all()
+
+    context = { 
+        'students': students
+    }
+
+    return render(request, 'students/student_home.html', context)
